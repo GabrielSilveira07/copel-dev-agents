@@ -1,0 +1,9 @@
+{
+  "name": "copel-dev",
+  "version": "0.1.0",
+  "description": "Agentes de desenvolvimento para projetos internos: guarda LGPD, auditoria de dados, guardião de regras, QA, nova função e release. As regras vêm do CLAUDE.md de cada projeto.",
+  "author": { "name": "Gabriel Silveira" },
+  "repository": "https://github.com/GabrielSilveira07/copel-dev-agents",
+  "license": "UNLICENSED",
+  "keywords": ["lgpd", "release", "qa", "regras-de-negocio"]
+}
