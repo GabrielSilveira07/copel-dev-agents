@@ -1,0 +1,12 @@
+{
+  "name": "copel-dev-agents",
+  "owner": { "name": "Gabriel Silveira" },
+  "description": "Marketplace privado com o plugin copel-dev.",
+  "plugins": [
+    {
+      "name": "copel-dev",
+      "source": "./",
+      "description": "Agentes de desenvolvimento: guarda LGPD, auditoria de dados, guardião de regras, QA, nova função e release."
+    }
+  ]
+}
